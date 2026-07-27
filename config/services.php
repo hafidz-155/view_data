@@ -35,4 +35,9 @@ return [
         ],
     ],
 
+    // Tambahkan konfigurasi Google Sheet ini di paling bawah:
+    'google' => [
+        'sheet_id' => env('GOOGLE_SPREADSHEET_ID'),
+    ],
+
 ];
